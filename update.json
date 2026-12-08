@@ -1,8 +1,8 @@
 {
   "packageName": "com.bigdawg.bdvpn",
-  "versionCode": 25,
-  "versionName": "1.27",
-  "apkUrl": "https://github.com/AgameEnt/BigDawgVPN-Releases/releases/download/v1.27/BigDawgVPN-v1.27.apk",
-  "sha256": "91e03af03d5adb167c68ba05ce7848eb67a7bf172b6c4e7f83656439305aa1b0",
+  "versionCode": 26,
+  "versionName": "1.28",
+  "apkUrl": "https://github.com/AgameEnt/BigDawgVPN-Releases/releases/download/v1.28/BigDawgVPN-v1.28.apk",
+  "sha256": "56de462601c2a6105db607d08846e698b5dd5b7718d817c069ea9b51f175b3c2",
   "notes": "Official Big Dawg VPN update with improvements and fixes."
 }
